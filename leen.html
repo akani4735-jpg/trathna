@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تراثنا</title>
+    <link rel="stylesheet" href="leen.css">
+</head>
+<body>
+    <div class="container">
+        <!-- العنوان -->
+        <h1 id="location-name">مرحبًا بك في مكانك السياحي!</h1>
+
+       
+        <p id="location-description">انت الآن في المنطقة التاريخية حيث يمكنك اكتشاف العديد من المعالم السياحية المدهشة.</p>
+
+       
+        <div id="language-buttons">
+            <button class="language-btn" id="arabic">عربي</button>
+            <button class="language-btn" id="english">English</button>
+            <button class="language-btn" id="french">Français</button>
+        </div>
+
+       
+        <button id="audio-guide-btn">تشغيل الدليل الصوتي</button>
+        <audio id="audio-guide" controls>
+            <source src="audio-guide-arabic.mp3" type="audio/mp3">
+        </audio>
+
+       
+        <button id="camera-btn">افتح الكاميرا</button>
+        <p id="camera-result">التعرف على المعالم بواسطة الكاميرا.</p>
+    </div>
+
+    <script src="leen.js"></script>
+</body>
+</html>
